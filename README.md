@@ -9,7 +9,7 @@
 
 ## リリース
 
-AmongUsバージョン : **19.0.0~**
+AmongUsバージョン : **19.1**
 
 **最新版は[こちら](https://github.com/BVpuropera/TheMegaHostRoles/releases/latest)**
 
