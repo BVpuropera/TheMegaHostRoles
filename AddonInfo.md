@@ -19,34 +19,34 @@ Addon機能はTMHRにない機能の追加・役職追加が可能です。
 ## テンプレート
 
 アドオンを作るテンプレートです。参考にどうぞ。<br>
-（Githubの都合上、|がついているものがありますが外してください。）
+（Githubの都合上、|がついているものがありますが外してください。）<br>
 
-|/-（C#のコードが始まるのを意味する）
-|-/（C#のコードが終わるのを意味する）
-|**（CSVが始まるのを意味する）
-|--（CSVが終わるのを意味する）
-/.（Harmony系のコードが始まるのを意味する）
-./（Harmony系のコードが終わるのを意味する）
-/U（UnityEngineを使用するコード（TextMeshPro等）が始まるのを意味する）
-U/（UnityEngineを使用するコード（TextMeshPro等）が終わるのを意味する）
-A/（Addonの終わりを意味する）
+|/-（C#のコードが始まるのを意味する）<br>
+|-/（C#のコードが終わるのを意味する）<br>
+*|*（CSVが始まるのを意味する）<br>
+|||--（CSVが終わるのを意味する）<br>
+/.（Harmony系のコードが始まるのを意味する）<br>
+./（Harmony系のコードが終わるのを意味する）<br>
+/U（UnityEngineを使用するコード（TextMeshPro等）が始まるのを意味する）<br>
+U/（UnityEngineを使用するコード（TextMeshPro等）が終わるのを意味する）<br>
+A/（Addonの終わりを意味する）<br>
 
-例：
-|**
-"[役職名]","英語の役職名","日本語の役職名"
-"[役職名+Info]","英語の役職説明","日本語の役職説明"
-"[役職名+InfoLong]","英語の役職説明ロング","日本語の役職説明ロング"
-|--
+例：<br>
+|*|*<br>
+"[役職名]","英語の役職名","日本語の役職名"<br>
+"[役職名+Info]","英語の役職説明","日本語の役職説明"<br>
+"[役職名+InfoLong]","英語の役職説明ロング","日本語の役職説明ロング"<br>
+|--<br>
 
-|/-
-using static TownOfHost.Translator;
-namespace TownOfHost.Roles.Impostor
-{
-（省略）
-}
-|-/
+|/-<br>
+using static TownOfHost.Translator;<br>
+namespace TownOfHost.Roles.Impostor<br>
+{<br>
+（省略）<br>
+}<br>
+|-/<br>
 
-A/
+A/<br>
 
 
 ## 役職の移植、参考、システムの移植を行わせてもらったMOD
